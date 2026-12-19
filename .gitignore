@@ -1,0 +1,14 @@
+# e2 studio build output and workspace state
+firmware/ra6e2/Debug/
+firmware/ra6e2/Release/
+.metadata/
+*.o
+*.d
+*.su
+# python / CAD scratch
+__pycache__/
+hardware/case/prev/
+# editors / OS
+*~
+*.swp
+.DS_Store

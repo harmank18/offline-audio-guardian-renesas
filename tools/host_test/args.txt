@@ -1,0 +1,1 @@
+clips/clip0_down.pcm down clips/clip1_go.pcm go clips/clip2_left.pcm left clips/clip3_no.pcm no clips/clip4_off.pcm off clips/clip5_on.pcm on clips/clip6_right.pcm right clips/clip7_stop.pcm stop

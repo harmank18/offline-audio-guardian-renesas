@@ -1,0 +1,6 @@
+8cb38c64 app/app_main.c
+bc7a55f7 link/uart_link.c
+87136c62 link/uart_link.h
+e719fe05 ui/ui.c
+67bf805d ui/lcd_oled.c
+0690a240 kws/kws_net.c
